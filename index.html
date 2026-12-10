@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142d43">
+<title>Vilket land vill du läsa dig till? | LiUB</title>
+<style>
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#faf7f0;color:#172e3d}*{box-sizing:border-box}body{margin:0;background-image:radial-gradient(#d4c6a54d .7px,transparent .7px);background-size:20px 20px}.wrap{max-width:720px;margin:auto;padding:24px 16px 70px}.brand{font-size:11px;font-weight:800;letter-spacing:.11em;color:#244f65;margin:0 0 12px}.hero{border-radius:22px;background:#142e45;color:white;padding:30px 28px;border:1px solid #c9a667;box-shadow:0 6px 20px #152a3b15}.eyebrow{color:#e9c88b;font-size:13px;font-weight:700;letter-spacing:.05em}h1{font-size:clamp(31px,6.5vw,46px);line-height:1.1;margin:12px 0}p{line-height:1.55}.hero p{max-width:520px;color:#e5e9e8;margin-bottom:0}h2{font-size:21px;margin:0 0 14px}.section{margin-top:26px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.choice{min-height:82px;text-align:left;border:1px solid #d2b87d;border-radius:14px;background:#fffefa;padding:14px;font:inherit;color:#1c3444;font-weight:750;cursor:pointer;box-shadow:0 3px 0 #e6dcc5}.choice:hover{background:#f4eddd}.continent{min-height:65px;text-align:center}.choice[aria-pressed="true"]{background:#e6ecf0;border-color:#557789}.flag{display:block;font-size:26px;margin-bottom:6px}.country{min-height:68px}.country .flag{font-size:22px}.card{border:1px solid #d2b87d;border-radius:18px;background:#fffefa;padding:22px;margin-top:22px;box-shadow:0 3px 12px #0000000b}.label{font-size:12px;font-weight:850;color:#9a6725;letter-spacing:.08em;text-transform:uppercase}.title{font-size:26px;margin:12px 0 5px}.author{font-weight:700;margin:0}.detail{color:#506573;font-size:14px;margin:6px 0}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.action{border:0;border-radius:30px;padding:12px 15px;background:#eae7df;color:#183447;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}.action.primary{background:#173f58;color:#fff}.action.gold{background:#b78944;color:#fff}.back{border:0;background:none;color:#215a73;font:inherit;font-weight:750;cursor:pointer;padding:0;margin-bottom:14px}.notice{color:#566b75;font-size:14px}.muted{color:#6c7880;font-size:12px;margin-top:24px}button:focus-visible,a:focus-visible{outline:3px solid #b78944;outline-offset:3px}[hidden]{display:none!important}@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:25px 20px}.choice{padding:12px}.wrap{padding:18px 12px 45px}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="brand">BOKTIPS FRÅN LINKÖPINGS UNIVERSITETSBIBLIOTEK</p>
+<header class="hero"><div class="eyebrow">✦ Nobelpriset i litteratur ✦</div><h1>Vilken del av världen vill du läsa dig till?</h1><p>Välj först en världsdel, sedan ett land. Upptäck böcker av Nobelpristagare i litteratur från hela världen.</p></header>
+<section id="continentsSection" class="section"><h2>1. Välj världsdel</h2><div id="continents" class="grid"></div></section>
+<section id="countriesSection" class="section" hidden><button id="backContinents" class="back" type="button">← Välj en annan världsdel</button><h2 id="countryHeading">2. Välj land</h2><div id="countries" class="grid"></div></section>
+<section id="bookSection" class="section" hidden><button id="backCountries" class="back" type="button">← Välj ett annat land</button><div class="card" aria-live="polite"><div id="bookLabel" class="label"></div><div id="bookContent"></div><div class="actions" id="bookActions"><a id="catalog" class="action gold" target="_blank" rel="noopener noreferrer" hidden>📚 Hitta boken i LiUB:s katalog ↗</a><button id="again" class="action primary" type="button" hidden>🎲 Ge mig ett annat boktips</button><button id="otherCountry" class="action" type="button">🌍 Välj ett annat land</button></div></div></section>
+<p class="muted">Länderna utgår från Nobelpristagare i litteratur. Historiska statsbildningar kan redovisas i bokinformationen, medan dagens länder används för valen. Landskopplingar kan behöva kompletteras för pristagare med flera nationaliteter.</p>
+</main>
+<script>
+// Landsregistret kan kompletteras utan att layouten ändras.
+const continents=[
+ {name:'Europa',icon:'🌍',countries:[['Belgien','🇧🇪'],['Danmark','🇩🇰'],['Finland','🇫🇮'],['Frankrike','🇫🇷'],['Grekland','🇬🇷'],['Irland','🇮🇪'],['Island','🇮🇸'],['Italien','🇮🇹'],['Norge','🇳🇴'],['Polen','🇵🇱'],['Portugal','🇵🇹'],['Schweiz','🇨🇭'],['Spanien','🇪🇸'],['Storbritannien','🇬🇧'],['Sverige','🇸🇪'],['Tjeckien','🇨🇿'],['Tyskland','🇩🇪'],['Ungern','🇭🇺'],['Österrike','🇦🇹'],['Belarus','🇧🇾'],['Bosnien och Hercegovina','🇧🇦'],['Ryssland','🇷🇺']]},
+ {name:'Asien',icon:'🌏',countries:[['Indien','🇮🇳'],['Israel','🇮🇱'],['Japan','🇯🇵'],['Kina','🇨🇳'],['Sydkorea','🇰🇷'],['Turkiet','🇹🇷']]},
+ {name:'Afrika',icon:'🌍',countries:[['Egypten','🇪🇬'],['Nigeria','🇳🇬'],['Sydafrika','🇿🇦']]},
+ {name:'Nordamerika',icon:'🌎',countries:[['Kanada','🇨🇦'],['Mexiko','🇲🇽'],['Saint Lucia','🇱🇨'],['USA','🇺🇸'],['Guatemala','🇬🇹']]},
+ {name:'Sydamerika',icon:'🌎',countries:[['Chile','🇨🇱'],['Colombia','🇨🇴'],['Peru','🇵🇪']]},
+ {name:'Oceanien',icon:'🌏',countries:[['Australien','🇦🇺']]}
+];
+// Lägg böcker i en separat bocker.json bredvid index.html.
+// Format: [{"land":"Sverige","titel":"...","forfattare":"...","nobelar":1909,"beskrivning":"...","lank":"https://...","historisktLand":"..."}]
+let books=[],selectedContinent=null,selectedCountry=null,lastIndex=-1;
+const $=id=>document.getElementById(id);
+const sorted=arr=>[...arr].sort((a,b)=>a[0].localeCompare(b[0],'sv'));
+function button(label,icon,fn,extra=''){
+ const b=document.createElement('button');b.type='button';b.className='choice '+extra;
+ const s=document.createElement('span');s.className='flag';s.setAttribute('aria-hidden','true');s.textContent=icon;
+ b.append(s,document.createTextNode(label));b.addEventListener('click',fn);return b;
+}
+function showContinents(){selectedContinent=null;selectedCountry=null;$('countriesSection').hidden=true;$('bookSection').hidden=true;$('continentsSection').hidden=false;}
+function showCountries(c){selectedContinent=c;selectedCountry=null;lastIndex=-1;$('continentsSection').hidden=true;$('bookSection').hidden=true;$('countriesSection').hidden=false;
+ $('countryHeading').textContent='2. Välj land i '+c.name;$('countries').replaceChildren();
+ sorted(c.countries).forEach(([name,flag])=>$('countries').append(button(name,flag,()=>showBookCountry(name,flag),'country')));
+}
+function showBookCountry(name,flag){selectedCountry={name,flag};lastIndex=-1;$('countriesSection').hidden=true;$('bookSection').hidden=false;pickBook();}
+function pickBook(){
+ const {name,flag}=selectedCountry;const matches=books.filter(b=>b.land===name&&b.titel&&b.forfattare);
+ $('bookLabel').textContent=flag+' '+name;$('bookContent').replaceChildren();
+ if(!matches.length){const h=document.createElement('h2');h.className='title';h.textContent='Boktips kommer snart!';const p=document.createElement('p');p.className='notice';p.textContent='Vi fyller på med böcker av Nobelpristagare i litteratur från '+name+'.';$('bookContent').append(h,p);$('catalog').hidden=true;$('again').hidden=true;return;}
+ let i=Math.floor(Math.random()*matches.length);if(matches.length>1&&i===lastIndex)i=(i+1)%matches.length;lastIndex=i;const b=matches[i];
+ const h=document.createElement('h2');h.className='title';h.textContent=b.titel;
+ const a=document.createElement('p');a.className='author';a.textContent=b.forfattare;
+ const meta=document.createElement('p');meta.className='detail';meta.textContent='Nobelpriset i litteratur'+(b.nobelar?' '+b.nobelar:'')+(b.historisktLand?' · Historisk landstillhörighet: '+b.historisktLand:'');
+ const desc=document.createElement('p');desc.textContent=b.beskrivning||'';
+ $('bookContent').append(h,a,meta,desc);
+ const link=$('catalog');if(typeof b.lank==='string'&&/^https:\/\//.test(b.lank)){link.href=b.lank;link.hidden=false;}else{link.removeAttribute('href');link.hidden=true;}
+ $('again').hidden=matches.length<2;
+}
+continents.forEach(c=>{const b=document.createElement('button');b.type='button';b.className='choice continent';b.textContent=c.name;b.addEventListener('click',()=>showCountries(c));$('continents').append(b);});
+$('backContinents').addEventListener('click',showContinents);
+$('backCountries').addEventListener('click',()=>showCountries(selectedContinent));
+$('otherCountry').addEventListener('click',()=>showCountries(selectedContinent));
+$('again').addEventListener('click',pickBook);
+(async()=>{try{const r=await fetch('./bocker.json',{cache:'no-store'});if(!r.ok)return;const data=await r.json();if(Array.isArray(data))books=data;}catch(e){console.info('Bokregistret är ännu inte publicerat.');}})();
+</script></body></html>
