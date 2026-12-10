@@ -197,7 +197,7 @@
   "forfattare": "Annie Ernaux",
   "nobelar": 2022,
   "beskrivning": "En självbiografisk berättelse om en våldsam händelse i barndomen och hur skam, klass och familjens sociala villkor formar en människas liv.",
-  "lank": ""
+  "lank": "https://research.ebsco.com/plink/a295ba1f-636b-3796-9274-61d0efacba3c"
 },
   {
   "land": "Frankrike",
@@ -213,7 +213,7 @@
   "forfattare": "Annie Ernaux",
   "nobelar": 2022,
   "beskrivning": "En självbiografisk berättelse om en ung kvinnas första sexuella erfarenheter och hur skam, begär och minnen formar hennes identitet långt senare i livet.",
-  "lank": ""
+  "lank": "https://research.ebsco.com/plink/84cf848a-714e-31f0-8b64-681fc3e88088"
 },
   {
   "land": "Frankrike",
@@ -246,5 +246,101 @@
   "nobelar": 2022,
   "beskrivning": "En personlig och gripande berättelse om författarens mor, hennes liv och död. Med ett avskalat språk utforskar Ernaux minne, klass och relationen mellan mor och dotter.",
   "lank": "https://research.ebsco.com/plink/42b48bb9-c9f4-3774-bcf6-3fa3ce6badec"
+},
+  {
+  "land": "Tanzania",
+  "titel": "Den sista gåvan",
+  "forfattare": "Abdulrazak Gurnah",
+  "nobelar": 2021,
+  "beskrivning": "En gripande roman om familjehemligheter, exil och tillhörighet. När en far blir svårt sjuk börjar det förflutna komma ikapp familjen.",
+  "lank": "https://research.ebsco.com/plink/49adccb0-04d7-3984-bc61-c45b5b16abd0"
+},
+  {
+  "land": "Tanzania",
+  "titel": "Stöld",
+  "forfattare": "Abdulrazak Gurnah",
+  "nobelar": 2021,
+  "beskrivning": "En roman om kärlek, vänskap och klasskillnader i ett föränderligt Tanzania, där tre unga människors liv formas av både personliga drömmar och samhällets utveckling.",
+  "lank": "https://research.ebsco.com/plink/d4b9ba41-1548-35ad-bcd4-0a69b60fe266"
+},
+  {
+  "land": "Tanzania",
+  "titel": "Vid havet",
+  "forfattare": "Abdulrazak Gurnah",
+  "nobelar": 2021,
+  "beskrivning": "En gripande roman om flykt, exil och minnen. Två män från Zanzibar möts i England, där deras sammanflätade förflutna väcker frågor om skuld, försoning och tillhörighet.",
+  "lank": "https://research.ebsco.com/plink/1771fdea-d035-3dce-8c6b-ccc0a36f72a7"
+},
+  {
+  "land": "Tanzania",
+  "titel": "Paradiset",
+  "forfattare": "Abdulrazak Gurnah",
+  "nobelar": 2021,
+  "beskrivning": "En roman om pojken Yusuf som lämnar sin familj och följer med en handelsman på resor genom Östafrika. En berättelse om uppväxt, frihet och kolonialismens skugga.",
+  "lank": "https://research.ebsco.com/plink/f9617449-5dc9-3db8-a24e-195aa6992d4d"
+},
+  {
+  "land": "USA",
+  "titel": "Ett byliv",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En poetisk skildring av livet i en by, där årstidernas växlingar, kärlek, åldrande och död bildar en stillsam berättelse om människans tillvaro.",
+  "lank": "https://research.ebsco.com/plink/a2cc21e6-e331-335e-9537-6dd84abf6d24"
+},
+  {
+  "land": "USA",
+  "titel": "Meadowlands",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En diktsamling där ett sönderfallande äktenskap speglas i berättelsen om Odysseus och Penelope. Med skärpa och ironi utforskar Glück kärlek, svek och längtan.",
+  "lank": "https://research.ebsco.com/plink/0356021c-9c0d-37d6-b124-b74488d8af8f"
+},
+  {
+  "land": "USA",
+  "titel": "Marigold och Rose: en berättelse",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En ömsint och finurlig berättelse om tvillingsystrarna Marigold och Rose, som upptäcker världen under sitt första levnadsår. En liten berättelse om familjeliv, språk och att bli en egen person.",
+  "lank": "https://research.ebsco.com/plink/e9689b18-8b59-3f37-9455-7b7881388b2e"
+},
+  {
+  "land": "USA",
+  "titel": "Trofast och ädel natt",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En poetisk och drömlik diktsamling om minne, ensamhet, åldrande och död, där sagans värld möter livets stora frågor.",
+  "lank": "https://research.ebsco.com/plink/a32e8b69-b10d-3671-9bbb-77e5d3f07cce"
+},
+  {
+  "land": "USA",
+  "titel": "Vinterrecept från kollektivet",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En lågmäld och gåtfull diktsamling om åldrande, minne och förlust, där vardagliga ögonblick möter sagolika bilder och frågor om livets förgänglighet.",
+  "lank": "https://research.ebsco.com/plink/4ea7152e-a497-37b7-9863-b7e6d646f4ee"
+},
+  {
+  "land": "USA",
+  "titel": "Vild iris",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En prisbelönt diktsamling där blommor, människor och Gud för en poetisk dialog om liv, död, lidande och återfödelse. Naturens växlingar blir en spegel av människans existens.",
+  "lank": "https://research.ebsco.com/plink/be215077-39dd-39dc-a3a6-49e53096a63d"
+},
+  {
+  "land": "USA",
+  "titel": "Ararat",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En stark och personlig diktsamling om sorg, familjerelationer och förlust. Med ett avskalat och skoningslöst språk utforskar Glück relationerna mellan mödrar, döttrar och systrar.",
+  "lank": "https://research.ebsco.com/plink/65af207e-afae-3bd5-b6ec-c2250b044eb9"
+},
+  {
+  "land": "USA",
+  "titel": "Averno",
+  "forfattare": "Louise Glück",
+  "nobelar": 2020,
+  "beskrivning": "En suggestiv diktsamling där myten om Persefone vävs samman med frågor om liv, död, förlust och återfödelse. En poetisk utforskning av gränsen mellan ljus och mörker.",
+  "lank": "https://research.ebsco.com/plink/22777190-8673-3d8e-9df8-8a7603edcf88"
 }
 ]
